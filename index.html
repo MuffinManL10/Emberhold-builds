@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberhold: download for playtesting</title>
+<link rel="icon" href="ember.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #14121a; --panel: #2e1f1a; --border: #6e4a2f; --btn: #4a3022;
+    --accent: #f29b3a; --gold: #f7c25c; --light: #fff6d8;
+    --text: #dfe8ef; --dim: #bdb8b5; --night: #1c2440; --bad: #c9606a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 18px/1.5 "Pixelify Sans", ui-monospace, monospace;
+    background-image: radial-gradient(ellipse at 50% -10%, #2b3a5c 0%, var(--bg) 60%);
+    min-height: 100vh;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { display: flex; align-items: center; gap: 16px; }
+  .ember {
+    width: 60px; height: 60px; image-rendering: pixelated;
+    background: url(ember.png) 0 0 / 360px 60px; animation: flick .84s steps(6) infinite;
+  }
+  @keyframes flick { to { background-position: -360px 0; } }
+  @media (prefers-reduced-motion: reduce) { .ember { animation: none; } }
+  h1 { margin: 0; font-size: 56px; font-weight: 600; color: var(--accent); letter-spacing: 2px; line-height: 1; }
+  .sub { color: var(--dim); margin: 6px 0 0; }
+  .box { background: var(--panel); border: 2px solid var(--border); padding: 20px 24px; margin-top: 28px; }
+  h2 { margin: 0 0 12px; font-size: 22px; color: var(--gold); font-weight: 600; }
+  .buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+  a.btn {
+    display: inline-block; text-decoration: none; padding: 14px 22px; font-size: 20px;
+    background: #b56624; color: var(--light); border: 2px solid var(--accent);
+    box-shadow: 0 4px 0 #6e4a2f;
+  }
+  a.btn:hover { background: var(--accent); color: var(--bg); }
+  a.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #6e4a2f; }
+  a.btn.alt { background: var(--btn); border-color: var(--border); color: var(--text); }
+  a.btn.alt:hover { background: var(--border); }
+  a.btn.mine { outline: 2px dashed var(--gold); outline-offset: 4px; }
+  .small { color: var(--dim); font-size: 15px; margin: 12px 0 0; }
+  ol { margin: 8px 0 0; padding-left: 24px; }
+  li { margin: 4px 0; }
+  b { color: var(--light); font-weight: 600; }
+  .latest .ver { color: var(--accent); font-weight: 600; }
+  .latest .date { color: var(--dim); font-size: 15px; }
+  .latest ul { margin: 10px 0 0; padding-left: 20px; }
+  details { margin-top: 10px; }
+  summary { cursor: pointer; color: var(--gold); }
+  footer { color: #6e4a2f; font-size: 14px; margin-top: 36px; text-align: center; }
+  a { color: var(--gold); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="ember" role="img" aria-label="The Ember"></div>
+    <div>
+      <h1>EMBERHOLD</h1>
+      <p class="sub">A survival kingdom in the world of Talos · playtest</p>
+    </div>
+  </header>
+
+  <section class="box">
+    <h2>Get the launcher</h2>
+    <p style="margin-top:0">Download it once. Each time you open it, it checks for a new version, downloads it, and starts the game. You can also go back to any older version.</p>
+    <div class="buttons">
+      <a class="btn" id="win" href="https://github.com/MuffinManL10/Emberhold-builds/releases/download/launcher/EmberholdLauncher-Windows.zip">Windows</a>
+      <a class="btn" id="mac" href="https://github.com/MuffinManL10/Emberhold-builds/releases/download/launcher/EmberholdLauncher-Mac.zip">Mac</a>
+      <a class="btn alt" id="lin" href="https://github.com/MuffinManL10/Emberhold-builds/releases/download/launcher/EmberholdLauncher-Linux.zip">Linux</a>
+    </div>
+    <p class="small">About 40 MB to download, plus about 40 MB for each version of the game you play.</p>
+  </section>
+
+  <section class="box">
+    <h2>Opening it the first time</h2>
+    <p style="margin-top:0">Your computer doesn't know this game yet, so it asks you to confirm once.</p>
+    <details open id="howwin"><summary>On Windows</summary>
+      <ol>
+        <li>Open the zip and drag <b>Emberhold Launcher</b> to your desktop (or any folder).</li>
+        <li>Double-click it. If a blue box says <b>"Windows protected your PC"</b>, click <b>More info</b>, then <b>Run anyway</b>.</li>
+      </ol>
+    </details>
+    <details open id="howmac"><summary>On a Mac</summary>
+      <ol>
+        <li>Double-click the zip, then drag <b>Emberhold Launcher</b> into your <b>Applications</b> folder.</li>
+        <li>Open it. When the Mac says it can't check it, click <b>Done</b> (or <b>OK</b>).</li>
+        <li>Open <b>System Settings</b> → <b>Privacy &amp; Security</b>, scroll down, and click <b>Open Anyway</b> next to Emberhold Launcher. Enter your password if asked.</li>
+        <li>From then on it opens normally.</li>
+      </ol>
+    </details>
+    <p class="small">Your worlds stay on your computer and are kept when the game updates. A world saved in a newer version can't be opened in an older one, so going back can't harm it.</p>
+  </section>
+
+  <section class="box latest" id="latest" hidden>
+    <h2>What's new</h2>
+    <div><span class="ver" id="ver"></span> <span class="date" id="date"></span></div>
+    <div id="title"></div>
+    <ul id="notes"></ul>
+  </section>
+
+  <footer>Found a bug, or something feels unfair or confusing? Tell Lucci. · Coquitega Studios</footer>
+</main>
+<script>
+  // point the main button at this computer
+  const ua = navigator.userAgent;
+  const mine = /Mac/.test(ua) ? "mac" : /Win/.test(ua) ? "win" : /Linux/.test(ua) ? "lin" : "";
+  if (mine) document.getElementById(mine).classList.add("mine");
+  if (mine === "mac") document.getElementById("howwin").open = false;
+  if (mine === "win") document.getElementById("howmac").open = false;
+  // the newest version's notes
+  fetch("versions.json", { cache: "no-store" }).then(r => r.json()).then(m => {
+    const v = (m.versions || [])[0];
+    if (!v) return;
+    document.getElementById("ver").textContent = v.ver;
+    document.getElementById("date").textContent = v.date ? "· " + v.date : "";
+    document.getElementById("title").textContent = v.title || "";
+    const ul = document.getElementById("notes");
+    (v.notes || "").split("\n").filter(Boolean).slice(0, 12).forEach(line => {
+      const li = document.createElement("li");
+      li.textContent = line.replace(/^• /, "");
+      ul.appendChild(li);
+    });
+    document.getElementById("latest").hidden = false;
+  }).catch(() => {});
+</script>
+</body>
+</html>

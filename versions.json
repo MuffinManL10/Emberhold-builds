@@ -1,0 +1,199 @@
+{
+ "versions": [
+  {
+   "ver": "Alpha 0.56",
+   "id": "0.56",
+   "date": "Dec 19, 2026",
+   "title": "The launcher",
+   "notes": "• Download it once, for Windows or Mac. Each time you open it, it checks for a new version, downloads it and starts the game.\n• Pick any older version from the list to play it again. Versions you have are marked \"installed\", and you can remove the ones you don't need.\n• It shows what's new in each version, and still plays the versions you have when you're offline.\n• Your worlds are safe across versions. A world saved in a newer version can't be opened in an older one (the worlds list says which version it needs), so going back can't damage it. Versions from before this one keep their own separate worlds.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.56/emberhold-0.56-windows.zip",
+     "size": 41462726,
+     "sha256": "42b5465b32de2c9b7335e260fd321efa3cd1d7091ee139f5cca924f50f086fbd"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.56/emberhold-0.56-macos.zip",
+     "size": 62776440,
+     "sha256": "7ddd1181ae76c7db84d949593d1f26fa10de2a7155ae08a72aebc16ff1590b12"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.56/emberhold-0.56-linux.zip",
+     "size": 34382792,
+     "sha256": "70b29600a6c6c1fbef634c00676a173e350da2638783932fb9efaeb874416cb1"
+    }
+   }
+  },
+  {
+   "ver": "Alpha 0.55",
+   "id": "0.55",
+   "date": "Dec 18, 2026",
+   "title": "The wide world (Stage 10, part 4)",
+   "notes": "• Waystation inn: a night's rest, a hot meal, and rumors that send you on small quests.\n• Charcoal burners' camp in the woods: charcoal for coin or wood.\n• Toll bridge on a river: buy the tolls (bargain them down if you can) or take the bridge by force. Once it's yours, it pays you every day.\n• Mill on the river: grinds your grain for a share, long before you have a mill of your own.\n• Hunters' lodge: furs for sale, and they'll teach you tracking, so game lets you get closer.\n• Fishing hamlet on stilts: fish for sale. Clear out the wolves that trouble them and the families come to live with you.\n• Smugglers' cove on the coast: cheap imports, at a cost in trust.\n• Hermit's hut: remedies, and a gift if you sit and listen.\n• Find a lost child before the second night.\n• Follow an old miner's tale to a lost seam of ore.\n• Do someone a favor (bring them what they've been wishing for).\n• Clear a bandit camp for the reeve's bounty.\n• Buy a trade license and your market's bales and crates sell for a fifth more.\n• Sign a caravan contract and a caravan rolls in every week with 120 coin and goods to trade. It pays more if it passes a restored Adolan waystation.\n• Letters of credit from the bank are worth 20 coin anywhere, and thieves can't spend them.\n• Carpenters make cartwheels, and two cartwheels make an ox cart: kept in your stores, it lets your haulers carry three times as much.\n• Fig cuttings and olive saplings grow into fig and olive trees.\n• Build an inn (Village): visitors stay a day longer and pay for their rooms, and the innkeeper cooks stew and pies for the town.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.55/emberhold-0.55-windows.zip",
+     "size": 41462026,
+     "sha256": "35174de9ed960edb589149f281775578b665dbc0ffd2109f065edad6410ba8f5"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.55/emberhold-0.55-macos.zip",
+     "size": 62775458,
+     "sha256": "eaebd69e70dd62710a58aee875e347ede23dfe87280a268b1144fa4930791f5d"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.55/emberhold-0.55-linux.zip",
+     "size": 34381323,
+     "sha256": "bf19bac74b9353d9e8add2bcf76f2b17fea6d2f222ad31c55bfa839e3b00031c"
+    }
+   }
+  },
+  {
+   "ver": "Alpha 0.54",
+   "id": "0.54",
+   "date": "Dec 18, 2026",
+   "title": "Outlaws and intrigue (Stage 10, part 3)",
+   "notes": "• a spy slips away to the raiders, and raids hit harder for a week;\n• a saboteur sets a building on fire;\n• a thief empties a store;\n• an assassin comes for you in the night.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.54/emberhold-0.54-windows.zip",
+     "size": 41433505,
+     "sha256": "c6985a5b2645f6779915cad08d7e1d1788a962ddc33a507ee78afd58a090757d"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.54/emberhold-0.54-macos.zip",
+     "size": 62746230,
+     "sha256": "f7ada9cb33e122ed4c25be406f323d91c34cd66b9b2acf67c04709045f99ba37"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.54/emberhold-0.54-linux.zip",
+     "size": 34350221,
+     "sha256": "815ba084d5d58aed722394124b8f25b32d18303ab89328da79fddff802b86c58"
+    }
+   }
+  },
+  {
+   "ver": "Alpha 0.53",
+   "id": "0.53",
+   "date": "Dec 18, 2026",
+   "title": "The market and the far towns (Stage 10, part 2)",
+   "notes": "• They pack your surplus into bales, crates and casks: wool bales, fur bales, cheese crates, wine casks, iron ingot crates, timber rafts, dye bundles and salt cakes.\n• They sell those to the far towns, for more than the loose goods would fetch.\n• They buy the imports you pick in the square's menu: spice sacks, tea chests, silk bolts, sugar, cocoa, almonds, blood oranges, whale oil, incense, perfume and walrus ivory.\n• The mint (Town) strikes copper into coin and gold into gold crowns (worth 20 coin).\n• The bank (Town) brings back 5% interest on your stored coin every week.\n• A customs house on the coast brings a merchant ship once a week, with a full purse, rare goods and harbor dues.\n• A ferry landing on a river or lake brings travelers sooner, and each one pays the ferryman a coin.\n• Marzipan, hot chocolate (warming), dried figs, honeyed figs, blood orange marmalade and olive oil, all made in town from imports and your own figs and olives.\n• Olive oil and whale oil make candles.\n• Incense burns at the shrine and lifts spirits.\n• Perfume is worn, and cheers whoever wears it.\n• Walrus ivory comes from walruses (butcher one with a knife) and sells well.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.53/emberhold-0.53-windows.zip",
+     "size": 41418779,
+     "sha256": "1ccdb8184d8f5f65ccbf3098d9a92c5a248e142e6527869e0d7e138abf3db58f"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.53/emberhold-0.53-macos.zip",
+     "size": 62731997,
+     "sha256": "467cb52bbcac7b046d1993e8985155e5d27a0381e338dac5012e1fb77a8e7d59"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.53/emberhold-0.53-linux.zip",
+     "size": 34335596,
+     "sha256": "d7235c86840b853cf48c49c486a0bffcd4345c81128edbdf52da31fb825ecc78"
+    }
+   }
+  },
+  {
+   "ver": "Alpha 0.52",
+   "id": "0.52",
+   "date": "Dec 18, 2026",
+   "title": "Visitors on the road (Stage 10, part 1)",
+   "notes": "• Merchants buy your goods for Empire coins and sell tools, metal, cloth, spices, wine and more.\n• Peddlers carry seeds, string, salt, honey and candles, cheap.\n• Tinkers mend your worn tools and gear for 2 coin each, and cut old boots down into leather.\n• Minstrels play by your fire in the evening and cheer everyone up, more if you pay for the good songs.\n• Pilgrims bless your town if you give them some food for the road.\n• Wandering healers get your sick back on their feet by morning, 3 coin each, and sell remedies.\n• Sellswords guard your walls for 7 days for 15 coin, if a watchpost or barracks has room.\n• Refugees sometimes come instead, asking to stay.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.52/emberhold-0.52-windows.zip",
+     "size": 41397551,
+     "sha256": "a21b71445d82f0b3a60ead5c5ebfe27cc4936eeeaa24144e893e22b426466948"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.52/emberhold-0.52-macos.zip",
+     "size": 62711911,
+     "sha256": "8e40cf186f88f96415a5952e24f988a03ed670be6201b005ad6abc54c2b254fc"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.52/emberhold-0.52-linux.zip",
+     "size": 34315616,
+     "sha256": "f4f9c7423cb942a22c065642d21d286314d62059d1a06965f56e57a2ade35d21"
+    }
+   }
+  },
+  {
+   "ver": "Alpha 0.51",
+   "id": "0.51",
+   "date": "Dec 18, 2026",
+   "title": "Celebrations, weather wear and seasonal music (Stage 9, part 4)",
+   "notes": "• New materials: elk, deer and boar hides, and badger and wolverine pelts. You get them by butchering with a knife, and hunters and trappers bring them home too.\n• Clothes you can knit at the workbench: wool caps, scarves, socks and sweaters, earmuffs, rabbit-fur mittens, a fox-fur hat and a reed rain cape.\n• From the tailor and cobbler: a fur hood, a white fox hood, wolf-pelt, marten-trimmed and snow cloaks, a bearskin coat, an elkhide parka, an oilskin coat, fur-lined gloves and boots, and sealskin boots. They make them for the town's stores too.\n• Snowshoes make you faster over snow.\n• Ice cleats keep thin ice from giving way under you.\n• Bone goggles make chopping, mining and cutting quicker on snowy ground.\n• A white fox hood and a snow cloak let you get closer to game on snow.\n• Rain capes, oilskins, parkas and sealskin boots dry you off twice as fast.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.51/emberhold-0.51-windows.zip",
+     "size": 41383319,
+     "sha256": "b46a54ef737ccd2a5859fff7ca86f9d9578d15f0919a0e7f9c2290212f40263e"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.51/emberhold-0.51-macos.zip",
+     "size": 62696118,
+     "sha256": "52dfa6e1fd8f2c2af9571f5c2ab9b137c7e8e8fa3a37d6853f9e3be9c4be46a6"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.51/emberhold-0.51-linux.zip",
+     "size": 34301865,
+     "sha256": "88f521514ae5e7e17a4c12ac0e33883e57046e66a97da42cd9072e65d76fce70"
+    }
+   }
+  },
+  {
+   "ver": "Alpha 0.50",
+   "id": "0.50",
+   "date": "",
+   "title": "",
+   "notes": "",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.50/emberhold-0.50-windows.zip",
+     "size": 41360902,
+     "sha256": "eecb7d9a04af80127ce626fc6e4e2c48fdbf601bab024894a1fd33d32c7d8c0b"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.50/emberhold-0.50-macos.zip",
+     "size": 62674640,
+     "sha256": "ff9d6cc90a2f0b9f871aca17d01feb729b9f12e7b95577deb9fdf5334ea9088d"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.50/emberhold-0.50-linux.zip",
+     "size": 34279855,
+     "sha256": "5b3e03d0142444d039e10847ee7bf8d2e87dd7a4ddda2400181c0e4d396dbd0a"
+    }
+   }
+  },
+  {
+   "ver": "Alpha 0.49",
+   "id": "0.49",
+   "date": "Dec 17, 2026",
+   "title": "Disasters (Stage 9, part 2)",
+   "notes": "• It spreads from tree to tree with the wind every hour and leaves stumps that grow back.\n• It sets alight any building it reaches.\n• You'll see smoke over the burning woods.\n• It goes out in the rain or burns itself out.\n• The ground shakes, and walls and defenses crack.\n• Miners and quarrymen may be hurt by falling rock.\n• If you're in a cave, the roof comes down on you.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.49/emberhold-0.49-windows.zip",
+     "size": 41348956,
+     "sha256": "db66a71b75e09b56ea4a7734d67f73d900deb1dee48eb101572bcb9cb81d13a6"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.49/emberhold-0.49-macos.zip",
+     "size": 62662339,
+     "sha256": "0c944bcf82934220f4b3d64ac3450c110ebd930b2bfbe44e3292fc71360b6c95"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.49/emberhold-0.49-linux.zip",
+     "size": 34266347,
+     "sha256": "38317da44f2f03da37dc402b2d255b6c3e9bf33ddc925bb6c1b1a35aebdfa05c"
+    }
+   }
+  }
+ ],
+ "launcher": "1.0",
+ "page": "https://muffinmanl10.github.io/Emberhold-builds/",
+ "updated": "2026-12-19 20:03 UTC"
+}
