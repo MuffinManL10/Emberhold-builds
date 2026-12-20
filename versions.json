@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.57",
+   "id": "0.57",
+   "date": "Dec 20, 2026",
+   "title": "The balance pass",
+   "notes": "• Your wall ring now protects you. A closed ring of walls round your fire used to count for nothing in a raid (\"Defense 0/0, your wall ring has a gap\") as soon as you had buildings near it. Now a closed ring always defends the camp, and raiders wear themselves out on it.\n• A fire in your stores isn't the end of winter. When raiders burn down a storehouse or chest, your people now pull half of everything in it from the flames and carry it to your other stores, if they have room. Keep a second store!\n• Easy raids hit softer. On Easy, raids now come at three quarters of their strength as well as less often.\n• No more starving next to a full farmhouse. When your chests were full, farmers, fishers and hunters left their haul at their own workplace, even with room in the storehouse, and it sat there all winter while people starved. Now it goes on to your storehouses, cellars and granaries. And if the stores do run dry, hungry people walk to the farm, fishing hut or hunting lodge and eat what's piled there.\n• Raiders leave the wild places alone. On their way to your fire they no longer burn the hermit's hut, the mill on the river or the hunters' lodge.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.57/emberhold-0.57-windows.zip",
+     "size": 41467496,
+     "sha256": "effe7f812b93337f54b6351ac5763d3e6b352f9e9a0dfe3ac47f0d8abe80bcfb"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.57/emberhold-0.57-macos.zip",
+     "size": 62779783,
+     "sha256": "d9d83d92335d76f6d82fb69dd8aa0db9355b280151694b048025f282eeffec11"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.57/emberhold-0.57-linux.zip",
+     "size": 34386582,
+     "sha256": "2b1854b9571c7c05362d94ceddffa36de811e14b011f391eb7db64b78637e2b9"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.56",
    "id": "0.56",
    "date": "Dec 19, 2026",
@@ -195,5 +219,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-19 20:03 UTC"
+ "updated": "2026-12-20 10:19 UTC"
 }
