@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.61",
+   "id": "0.61",
+   "date": "Dec 24, 2026",
+   "title": "New homes and the yard",
+   "notes": "• The lean-to: a cold branch-and-hide shelter for two, from the very first camp, until something better is built.\n• The farmstead cottage (Hamlet): a home for 6 with its own garden. From spring to autumn it adds a vegetable or two to your stores each day.\n• The craftsman's house (Village): a shop below, a home above, for 4. People with a trade are a little happier living here.\n• The merchant's house (Town): a tall, rich home for 4. Its people expect comfort 20: give them that and they are happier each day, leave it bare and they grumble.\n• The tenement block (City): cheap housing for 60, but fevers spread there unless a well is close by.\n• Wattle panels and daub: weave sticks and mix clay with straw to build the lean-to, the cottage and wattle fences.\n• The yard, 21 things to build outside: wattle, split-rail and picket fences, low stone walls, iron railings, a garden gate, a rose trellis, a rain barrel, a wheelbarrow, a handcart, a weathervane, a wind chime, a birdhouse, stepping stones, a woodpile, a marble statue, a stone birdbath, a hitching post, a mounting block, a laundry line and a doghouse. Find them in the new Yard group of the build menu. Each different piece within 4 tiles of a home adds to its comfort, up to 6.\n• Every home now cheers its people by its comfort, the turf house, stilt house, shepherd's hut and reed hut included.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.61/emberhold-0.61-windows.zip",
+     "size": 41632708,
+     "sha256": "02e268cebf995dd619e45dc3cc233ea2b92a886b017368e2453ac48855dee8fe"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.61/emberhold-0.61-macos.zip",
+     "size": 62949847,
+     "sha256": "5f7d9d5770b5192c9f78d6268308f35bb637568b1e88713168735f8893515f17"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.61/emberhold-0.61-linux.zip",
+     "size": 34550850,
+     "sha256": "02107d3d31ab7c973b226baa0c6bc02d3e9941b87da7c1270d590c1bc11f4645"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.60",
    "id": "0.60",
    "date": "Dec 24, 2026",
@@ -291,5 +315,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-24 15:47 UTC"
+ "updated": "2026-12-24 16:01 UTC"
 }
