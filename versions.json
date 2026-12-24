@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.59",
+   "id": "0.59",
+   "date": "Dec 24, 2026",
+   "title": "Textiles, lights and household goods",
+   "notes": "• 50 textiles: rugs, runners, curtains, cushions and quilts in natural wool and seven dyes (woad blue, madder red, weld yellow, gall black, lichen purple, ochre and moss green), plus wool blankets, fur throws, bearskin and wolf rugs, sheepskins, feather pillows, linen sheets, a silk bedspread, a house banner and the one royal standard. The weaver's shop makes them.\n• Rugs, curtains and quilts keep a home warmer: each warm piece adds 1° inside, up to 4°.\n• Rugs lie under and small things sit on top. A tile can hold a rug, a piece of furniture and a small thing like a candlestick or a plate, so even a little hut has room. Tap a tile again to pick the next piece on it.\n• 16 lights: candlesticks, candelabras, chandeliers, wall sconces, oil and clay lamps, lanterns, glowcap and ember jars, rushlights and the Longest Night candle. Lamps and candlesticks burn candles or lamp oil from your stores, a tallow candle for 5 days and a beeswax candle for 10. A dark lamp is worth only half its comfort.\n• 51 household goods: bowls, plates, cups and tankards, pots and kettles, spinning wheels and looms, barrels and crates, chessboards and dice, wash basins, warming pans, andirons and fireplace screens, wall shields and crossed spears, toys for the children, a suit of armor and a clock. Bellows, storage jars and crocks can go in a home too, but your people leave them in the stores for their real jobs.\n• New materials: pewter (tin and a little copper), goose down (from geese, or from feathers), candle wicks, ochre (from the kiln or the clay pit), barrel staves, oak galls from felled oaks, and three new dyes at the dyer's: weld yellow from marigolds, lichen purple from Iceland moss and oak-gall black. The chandler now makes beeswax candles too.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.59/emberhold-0.59-windows.zip",
+     "size": 41584674,
+     "sha256": "cd1eaffc3ee6bb9ffdb0901f7365c16bd7f18f8b9a63dead86a4288dcf728e32"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.59/emberhold-0.59-macos.zip",
+     "size": 62901611,
+     "sha256": "927ab6d9c18799776e83389888186ac907f654d5a54146a642e57b7fc6e5f0d0"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.59/emberhold-0.59-linux.zip",
+     "size": 34503750,
+     "sha256": "c41642bf2d63e8d5436107b3c72302e14e2bd8420ac7638d24830ae669532463"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.58",
    "id": "0.58",
    "date": "Dec 24, 2026",
@@ -243,5 +267,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-24 14:23 UTC"
+ "updated": "2026-12-24 15:33 UTC"
 }
