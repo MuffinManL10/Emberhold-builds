@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.58",
+   "id": "0.58",
+   "date": "Dec 24, 2026",
+   "title": "Furniture for every home",
+   "notes": "• Walk into any home and furnish it. Pick a piece of furniture you have, in your pack or your stores, and click or tap a spot. Click a piece you put in to move it or take it back to the stores. New pieces push the home's plain old furniture aside.\n• Every home has a comfort score. The best chair counts in full, a second chair counts half, so variety beats a room full of stools. A cozy home (comfort 4) cheers the people in it a little every day, and a fine one (20) cheers them a lot.\n• Better homes need comfort. A home now needs comfort 4 to improve to its second level and comfort 10 for its third, along with everything it needed before.\n• Your people furnish their own homes. At dawn, each lived-in home takes a piece it needs from your stores, or swaps an old piece for a better one.\n• 117 pieces of furniture, in five woods from rough to gilded: chairs, stools, benches, tables, beds, bunk beds, cradles, wardrobes, bookshelves, desks, settles, rocking chairs, armor stands and more. There are also the canopy bed, bathtubs, mirrors, four thrones and the one and only Cradle of the founders. Make them at the workbench in the new Home tab once you have a carpenter's shop. Better woods open up as your settlement grows, and your carpenter makes plain beds, tables and chairs without being asked.\n• New materials: walnut, ironbark and birch logs come from felling those trees, and the tanner boils hide glue from hides.\n• Furniture you make also goes in your own home, adds to its comfort, and you can sleep in a bed you made.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.58/emberhold-0.58-windows.zip",
+     "size": 41526416,
+     "sha256": "24ded27db44fded15bfe128d10bae075530e5db4b0497dc2998f216bf0258070"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.58/emberhold-0.58-macos.zip",
+     "size": 62843674,
+     "sha256": "0ea34914a988df07a3960cb09f33df8541bad13f8e144240a9fc6e5a2c7ed4ee"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.58/emberhold-0.58-linux.zip",
+     "size": 34446061,
+     "sha256": "41701314b22319e037fcb079f7c7874f0e8efe0815c2826d7c591a932c72d594"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.57",
    "id": "0.57",
    "date": "Dec 20, 2026",
@@ -219,5 +243,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-20 10:19 UTC"
+ "updated": "2026-12-24 14:23 UTC"
 }
