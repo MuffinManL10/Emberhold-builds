@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.60",
+   "id": "0.60",
+   "date": "Dec 24, 2026",
+   "title": "Art, plants, music and public rooms",
+   "notes": "• 15 tapestries from the weaver, from the Founding to the four seasons and the Coronation. They hang on the wall and keep a room 1° warmer.\n• 15 paintings and drawings: portraits of the ruler, the heir and the family, landscapes, still lifes, a battle, the old Empire, a holy icon and a painted wall map. Paint them at the workbench with linen, a frame, ochre and flax oil. A child's drawing or a charcoal sketch costs next to nothing.\n• 19 plants and flowers: potted ferns, ivy, lavender, roses, lilies, moonblooms, glowcaps, a bay tree and more from the potter, plus vases, window boxes and dried bundles. Cut flowers now come from the wild flower patches (poppies, daisies, bluebells and the like).\n• 11 instruments: lute, fiddle, harp, hurdy-gurdy, bagpipes, drums, flutes, pan pipes and more. At weddings and festivals every different instrument your town owns makes everyone a little happier, up to 3.\n• Furnish the tavern, the inn, the halls, the market, the hospital and the shrine. There are 14 pieces made for them: a bar counter, tavern stools, an ale keg, darts, shuffleboard, a card table, a market counter, a map table, the Globe of Talos, a marble bust, a gallery bench, a trophy wall, an anatomy chart and a lectern. A comfortable tavern cheers everyone who drinks there, and a public room with comfort 10 or more makes newcomers come sooner.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.60/emberhold-0.60-windows.zip",
+     "size": 41618502,
+     "sha256": "45c3366849ea2ec8cb98a16387d6946fa06db6bd53e72199393022947996b050"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.60/emberhold-0.60-macos.zip",
+     "size": 62936781,
+     "sha256": "19e25b235279b1cbd5033e3f04624dc85c282778dd66aacfc7a6ed423a6034a9"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.60/emberhold-0.60-linux.zip",
+     "size": 34538151,
+     "sha256": "5bf22b0aba51f9cac226d5f620f209160537aecfa2881c901445871dd5895c0b"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.59",
    "id": "0.59",
    "date": "Dec 24, 2026",
@@ -267,5 +291,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-24 15:33 UTC"
+ "updated": "2026-12-24 15:47 UTC"
 }
