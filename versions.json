@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.62",
+   "id": "0.62",
+   "date": "Dec 25, 2026",
+   "title": "Woodworm, lockboxes and new saplings",
+   "notes": "• Woodworm: now and then the worm gets into a wooden piece of furniture in a lived-in home, mostly in spring and summer and never in winter. A worm-eaten piece shows little holes and is worth half its comfort. The worm can spread to the home's other wooden pieces, and after 21 days the piece crumbles to dust. Flax oil cures it. A carpenter in your town treats it with flax oil from the stores, or you can open the home, pick the piece and treat it yourself. Ironbark furniture never gets woodworm.\n• The lockbox: a strong little box from the carpenter (oak planks, hinges and iron). It sits on a table or shelf for 1 comfort, and each lockbox in a home keeps 10 coin safe from thieves.\n• Quince and mulberry saplings: plant them for a young orchard tree that bears fruit in a few days. You can get one by felling a wild mulberry tree, or now and then from the root of a grown quince or mulberry tree when you pick its fruit. Fairs and caravans sell them too.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.62/emberhold-0.62-windows.zip",
+     "size": 41637400,
+     "sha256": "25101f1dcdcdc3773176569a28c38f6a6103cbb37a97d251c5cab6c6f63e3fcb"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.62/emberhold-0.62-macos.zip",
+     "size": 62954632,
+     "sha256": "8a566279e7679ec57d27c243a2c976062514edcdc17f7766a0ba394dfed44ca9"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.62/emberhold-0.62-linux.zip",
+     "size": 34556321,
+     "sha256": "a0a93f0f0e468aff1b8db4a2db11feef47b604ae6ae63c5e28a58c67c0d35407"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.61",
    "id": "0.61",
    "date": "Dec 24, 2026",
@@ -315,5 +339,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-24 16:01 UTC"
+ "updated": "2026-12-25 02:31 UTC"
 }
