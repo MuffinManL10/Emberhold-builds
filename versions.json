@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.67",
+   "id": "0.67",
+   "date": "Dec 29, 2026",
+   "title": "Writing and reading",
+   "notes": "• Paper and the paper mill: a papermaker beats linen (or flax, or reeds) into paper. The tanner makes parchment and vellum, the chandler makes wax seals, and the fletcher (or you) cuts quills from feathers. Ink is the oak-gall ink from the dyeworks.\n• 60 books, 40 letters and 15 maps. Use one to read it. Everything you've read is kept on the Lore page of your Journal. - The first reading does something: a hunting book helps you stalk game, a herbal heals you, fables cheer your people, and histories teach your heir. - Maps show places on your map: an Empire ruin, a cave, a bandit camp, the far tundra or marsh. Treasure maps mark an X you can dig up with a shovel.\n• Where they come from: - You find them when you search places, ruins and abandoned buildings. - A scholar from afar comes to sell books, and a ruin delver sells maps and old letters (and buys relics). - Your own scholar writes books at the library: almanacs, cookbooks, fables, songbooks, a survey of your lands, the genealogy of your house and the town's chronicle.\n• The library: a librarian lends out every different book and letter in your stores, and the town is a little happier each day for it. Furnish it with a scribe's desk and your scholar writes twice as fast. At the library you can also write a sealed letter inviting a scholar to come tomorrow.\n• New for your home: a paper lantern and a deck of cards.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.67/emberhold-0.67-windows.zip",
+     "size": 41814642,
+     "sha256": "7eb1755f39a2294b4efaab709e7074d7652b5aee8be5ec8f05a398f2cd65d62a"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.67/emberhold-0.67-macos.zip",
+     "size": 63129413,
+     "sha256": "6e5a9a84a6e0a44bbda005adb37494c605adde57668487568026fd67b9feea5a"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.67/emberhold-0.67-linux.zip",
+     "size": 34731501,
+     "sha256": "3b52e151a52d9edc22bcbdee5f8131a57609423a04a2a23869ea0ca2f5b4466f"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.66",
    "id": "0.66",
    "date": "Dec 29, 2026",
@@ -435,5 +459,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 17:10 UTC"
+ "updated": "2026-12-29 17:27 UTC"
 }
