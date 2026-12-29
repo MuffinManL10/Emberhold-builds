@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.68",
+   "id": "0.68",
+   "date": "Dec 29, 2026",
+   "title": "Relics, heirlooms and the chronicle of your house",
+   "notes": "• Your collection: 42 relics of the Empire, 40 collectibles and 20 heirlooms. Use one to look it over and add it to your collection, kept on the Lore page of your Journal. Every 10 different pieces, word gets round and the town is happier. - Set any of them out in a home: each is its own kind of piece, so a shelf of them adds up to real comfort. Heirlooms are the finest.\n• Relics: clean one of the old relics you dig up (use it) and find out what it really is: a cracked imperial seal, a golden funeral mask, a coal that has burned since before the Long Dark...\n• Collectibles: Empire coins, lucky horseshoes, a music box, a toy soldier, a prophecy... They turn up when you search places and ruins, in buried treasure, and in the ruin delver's pack. Now and then one of your people carves you a gift.\n• Fossil beds in the hills, mountains and rocky shores: dig with a pickaxe for fossil shells, ferns, fish and teeth.\n• Heirlooms come with the life of your house: the first Ember's coal from the start, the house's wedding band when the ruler marries, baby's first shoes, a wooden sword and a coming-of-age dagger as the heir grows, the founder's knife, crown and journal at the first succession, the ancestor's sword if a ruler falls in battle, and more. Heirlooms are never sold.\n• The ancestral hall (Village): set your heirlooms out there, or keep them in your stores. Every 4 heirlooms teach your heir a little each day. Visit it to remember those who ruled before you.\n• The university (Town): professors write books and tutor your heir every day. Ten Empire relics in your stores give them even more to teach.\n• The monastery (Village): monks copy books and brew ale and mead.\n• The chronicle of your house: the Lore page lists every ruler of your house, and reading The Chronicle or the Genealogy of Your House now tells your own story.\n• Fixed: the ruins and abandoned places from Alpha 0.66 now really appear in the wild. Before, they only showed up through the command bar.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.68/emberhold-0.68-windows.zip",
+     "size": 41865474,
+     "sha256": "8e6ba410344b6e229d8e2c774f5269130e63f0c19df089ed4804b1c387abea59"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.68/emberhold-0.68-macos.zip",
+     "size": 63182906,
+     "sha256": "059ad65ca7fe15f1df8d0cbc1c715dab7732269ab35ea5db70973bdb448ef670"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.68/emberhold-0.68-linux.zip",
+     "size": 34783466,
+     "sha256": "ed263485b64aae73e5c530c2a47431161cc089e88a568134ceb101095198ed36"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.67",
    "id": "0.67",
    "date": "Dec 29, 2026",
@@ -459,5 +483,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 17:27 UTC"
+ "updated": "2026-12-29 17:43 UTC"
 }
