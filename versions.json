@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.71",
+   "id": "0.71",
+   "date": "Dec 29, 2026",
+   "title": "Water, heat and roads",
+   "notes": "• Heat: - The coal store keeps fuel dry, so every fire in town burns 15% less. - A windbreak hedge makes everything near it 2° warmer. - A hypocaust (Town) warms the floors of the buildings right beside it by 8°. - The great furnace (City) heats a whole quarter of the city. - The ember lantern (Town) is lit from the Ember itself. It glows every night without fuel and warms the ground around it.\n• Water: - A cistern keeps nearby fields watered through droughts and heatwaves, and your people can fight fires from it. - The aqueduct (Town) waters every field you own and makes the bathhouse twice as cheering. - The well-house works as a well and keeps the water clean, so food poisoning is half as common. - A sewer (Town) means sickness spreads less, fleas come less often and the plague strikes half as often.\n• Roads: - The stone bridge reaches twice as far as a plank bridge, never burns, and is quick to walk. - The paved road (Town) is a new road, faster than cobbles. - Lamp posts light the streets at night and scare off thieves. Every 3 lamps burn a tallow or some lamp oil each night. - The stone lantern glows softly by homes. - Read a signpost to see where the places you've found lie.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.71/emberhold-0.71-windows.zip",
+     "size": 41917616,
+     "sha256": "beaeec292250026d4bef85b0490b84a0f6110aee16ac65315afcef7ad61cb07a"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.71/emberhold-0.71-macos.zip",
+     "size": 63235548,
+     "sha256": "ebd47fab4d9837aa8f72789e723457756c8d455ce6ea575ccf7636354519b124"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.71/emberhold-0.71-linux.zip",
+     "size": 34834835,
+     "sha256": "41459a02bd859ba1498a11ba445ddc9f4d12bbc177949a9bbb7e2c7c8c353ac3"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.70",
    "id": "0.70",
    "date": "Dec 29, 2026",
@@ -531,5 +555,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 18:25 UTC"
+ "updated": "2026-12-29 18:39 UTC"
 }
