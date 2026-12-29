@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.84",
+   "id": "0.84",
+   "date": "Dec 29, 2026",
+   "title": "War with other realms",
+   "notes": "• The realm beyond the pass: once your town has grown into a Town, the realm beyond the pass may declare war on you. At the Kingdom stage you can declare war yourself: make a declaration of war at the embassy and send it with your envoy.\n• Sieges: at war, their army marches on you every week. - It brings footmen, archers, knights in blue and ram crews. - A ram crew pounds walls and gates much harder. - Fallen knights leave steel, and sometimes a war trophy shield for your homes.\n• Winning: - Beat back 3 sieges without a breach, and they sue for peace. They pay 40 coin, 6 steel and their captured standard. - Or storm their fort: with a war camp, 5 soldiers and archers, a battering ram and 2 siege ladders in your stores, your army marches out and wins the war. - A peace treaty sent with your envoy also ends the war.\n• The siege workshop (Town): a siege engineer makes: - Ballista bolts and catapult stones. Kept in your stores, they make your ballista and catapult towers hit much harder. - Fire pots to throw. - Caltrops. Laying caltrops now takes a sack of them; the forge can make them too. - Battering rams and siege ladders.\n• The mountain pass fort (Town): while it stands, sieges come weaker and later, and every raid is a little weaker.\n• New visitors: - The envoy from beyond the pass exchanges gifts in peace, or agrees to peace for coin in war. - A foreign noble comes to dine at your table. - The mercenary captain hires out a company that makes raids weaker for two weeks. - The bounty hunter clears a bandit camp for you. - A knight-errant asks to join your service. - In war, deserters ask to join you and tell you when the next army comes.\n• Creative: `/war declare`, `/war peace` and `/war siege`.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.84/emberhold-0.84-windows.zip",
+     "size": 42163274,
+     "sha256": "a58c8a396c18eb7f411c4c46f816d3d7acc71e22e8253479734c4f9ab41c4308"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.84/emberhold-0.84-macos.zip",
+     "size": 63484982,
+     "sha256": "481901921f380ac2fe9a8506351af5f76d3147616bf17268bc4d69e5125ca494"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.84/emberhold-0.84-linux.zip",
+     "size": 35083416,
+     "sha256": "5ec189a9867ab31637b719ff43fc4921fbe1ebb6f4be5e570a85ded59c282264"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.83",
    "id": "0.83",
    "date": "Dec 29, 2026",
@@ -843,5 +867,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 22:18 UTC"
+ "updated": "2026-12-29 22:32 UTC"
 }
