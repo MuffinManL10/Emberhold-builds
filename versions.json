@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.73",
+   "id": "0.73",
+   "date": "Dec 29, 2026",
+   "title": "Festival decor",
+   "notes": "• 15 festival pieces to make and keep in your stores. When a festival, wedding, funeral or coronation is held, each kind of decor for it makes everyone happier (up to +4): - The Harvest Festival: harvest wreaths, straw harvest dolls, turnip and pumpkin lanterns, and bunting. - The Longest Night: a Yule log, evergreen garlands, holly wreaths and the Ember offering bowl. - Founders' Day: the Founders' Day banner, bunting and the offering bowl. - Weddings: the wedding arch and spring garlands. Funerals: the funeral wreath. Coronations: the coronation garland, banner and bunting. - The maypole dance: maypole ribbons and spring garlands.\n• Wreaths, garlands, lanterns, dolls and the Yule log are used up at the celebration. Banners, bunting, the arch, the ribbons and the bowl are kept year after year.\n• The snow sculpture: carve one from ice blocks in winter. It makes nearby homes comfortable, the town prettier and the Longest Night merrier, until the thaw melts it.\n• Masks: the festival mask and the masquerade mask, from the tailor, are fine clothes that cheer whoever wears them.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.73/emberhold-0.73-windows.zip",
+     "size": 41944411,
+     "sha256": "17b278d779cedd7c72540897df6926517ae4e010a04914038acc00082691f07a"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.73/emberhold-0.73-macos.zip",
+     "size": 63263384,
+     "sha256": "c28acc5399166080eeebc759d6f870cf312f96942f3e4ad309870e92480cafb7"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.73/emberhold-0.73-linux.zip",
+     "size": 34864857,
+     "sha256": "8e9dc28467bf086654b99b68b33ad202ba6eb57e11891f8959e2a310ded0ed46"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.72",
    "id": "0.72",
    "date": "Dec 29, 2026",
@@ -579,5 +603,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 18:52 UTC"
+ "updated": "2026-12-29 19:03 UTC"
 }
