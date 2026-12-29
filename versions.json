@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.74",
+   "id": "0.74",
+   "date": "Dec 29, 2026",
+   "title": "Everyday, dyed and children's clothes",
+   "notes": "• 17 everyday pieces: - From the tailor: linen shirts and dresses, wool dresses, felt hats, a cape, a shawl, a surcoat, a chaperon hat, a coif and a wimple. - From the cobbler: a leather jerkin, trousers, boots and gloves, sandals and turnshoes. - From the carpenter: wooden clogs. - Linen and sandals keep you cool in summer. Turnshoes make you a little quicker, and leather takes a little off blows.\n• Dyed clothes in seven colours: woad blue, madder red, weld yellow, gall black, lichen purple, ochre and moss green. Each colour comes as a cloak, a tunic, a dress and a hood. Dyed clothes are fine to wear and cheer whoever wears them.\n• Clothes for children and babies: - A child's tunic, winter coat and boots. - Swaddling cloth and a baby bonnet. - Your children take their own clothes from the stores first. Babies now wear baby clothes and are warmer for it. Grown-ups leave them alone.\n• The tailor and cobbler now make the children's clothes, linen shirts, wool dresses, capes, shawls and leather boots for your stores without being asked.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.74/emberhold-0.74-windows.zip",
+     "size": 41964147,
+     "sha256": "8349792e7356af8842b6e9365c1778ea36e43a0ee82d70e3760fb9c6ca42e00d"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.74/emberhold-0.74-macos.zip",
+     "size": 63281491,
+     "sha256": "a32fd27b5eda73c82c53d851b05fed4e2f842aed683633009a804339ca274a84"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.74/emberhold-0.74-linux.zip",
+     "size": 34883698,
+     "sha256": "6ca22f895847e81b4701fd89db6de7141a49a3db11ce57bbaf24dfc7ae8a2c69"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.73",
    "id": "0.73",
    "date": "Dec 29, 2026",
@@ -603,5 +627,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 19:03 UTC"
+ "updated": "2026-12-29 19:13 UTC"
 }
