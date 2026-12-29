@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.81",
+   "id": "0.81",
+   "date": "Dec 29, 2026",
+   "title": "Arms",
+   "notes": "• Nine new weapons, each in bronze, iron and steel: dagger, short sword, arming sword, longsword, hand axe, battle axe, warhammer, halberd and pike. Each fights its own way: - The dagger is the quickest. - The pike reaches furthest. - The warhammer hits hardest and leaves them reeling. - The halberd and the battle axe chop through several at once.\n• Javelins and the throwing axe: hold one and press attack to throw it, then pick it up where it lands.\n• More weapons: - The spiked club, the cudgel and the quarterstaff. - The war flail. - The boar spear, which hits beasts harder. - The lance, which hits twice as hard while you ride.\n• The masterwork weapons from the last update can now be wielded too.\n• New bows: - The shortbow draws quickest. - The hunting bow hits beasts harder. - The yew longbow has the longest, hardest shot. - The recurve bow is quick and still strong. - The light crossbow, heavy crossbow and arbalest each take longer to span and hit harder. - The war sling throws stones or lead shot.\n• New ammunition: - Steel arrows and steel bolts. - Whistling arrows, which make whatever they hit reel. Pick them in your pack to shoot them. - Sling stones and lead shot.\n• The weaponsmith's forge (Village): a weaponsmith forges the new weapons for your stores, and your guards take them up.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.81/emberhold-0.81-windows.zip",
+     "size": 42098320,
+     "sha256": "11ed7a333632d719b4ee60c723da8b753bcd206db92fd6025065563a1bf02a9c"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.81/emberhold-0.81-macos.zip",
+     "size": 63420658,
+     "sha256": "78efcd8de6278556637a79b5df1c11c273eaeb4852bd2ea7f51fcc5edaf30b54"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.81/emberhold-0.81-linux.zip",
+     "size": 35017140,
+     "sha256": "a62602ff235d1d74a620b4f3f0132689d111f912b2e82e683945b1a4d8a94d1a"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.80",
    "id": "0.80",
    "date": "Dec 29, 2026",
@@ -771,5 +795,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 21:24 UTC"
+ "updated": "2026-12-29 21:48 UTC"
 }
