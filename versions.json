@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.75",
+   "id": "0.75",
+   "date": "Dec 29, 2026",
+   "title": "Glass and lead",
+   "notes": "• Lead veins show up among the rocks in the hills and mountains, and deep in caves. Dig them with a bronze pickaxe or better. Melt the lead ore at the forge, or a smelter does it at the bloomery. Miners dig lead ore too.\n• The glassworks (Town) and its glassblower: - Potash comes from wood ash. Glass comes from sand and potash. - The glassblower also makes window panes (glass set in lead), bottles, goblets, glass vases, glass lanterns and crystal chandeliers.\n• The clockmaker's shop (Town) and its clockmaker, who makes hourglasses and telescopes. With a clockmaker at work, a clock tower speeds work by 6% instead of 3%.\n• Plaster, from lime, sand and fibre, made by the limeburner or by hand.\n• Better homes: from a home's menu, glaze its windows with 4 glass panes (+2° inside, +2 comfort) or plaster its walls with 4 plaster (+1° inside, +2 comfort, and fleas never get in).\n• Glass for the home: glass goblets, glass flower vases, glass lanterns, crystal chandeliers (City), hourglasses, telescopes (City) and a potted orange tree grown behind glass.\n• The market packs glass bottles and goblets into glassware crates for the far towns.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.75/emberhold-0.75-windows.zip",
+     "size": 41977904,
+     "sha256": "23562f1e238be362477cda216628bb851400890a8487de7e3542843248e62585"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.75/emberhold-0.75-macos.zip",
+     "size": 63295184,
+     "sha256": "6872c9c0c5240ede72eecf757f31bdd64c7cb3ab6ed5a1a273c87d987791768e"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.75/emberhold-0.75-linux.zip",
+     "size": 34897209,
+     "sha256": "ceb75497fe1f39dd10c6e4542151b58bb7b4545dd911d3f0a51ebfe9f9536e14"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.74",
    "id": "0.74",
    "date": "Dec 29, 2026",
@@ -627,5 +651,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 19:13 UTC"
+ "updated": "2026-12-29 20:11 UTC"
 }
