@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.85",
+   "id": "0.85",
+   "date": "Dec 29, 2026",
+   "title": "The sea",
+   "notes": "• The harbor (Town): with a merchant cog in your stores and 2 sailors, a trade voyage sails every week. It comes home with 20 coin and goods from the far ports.\n• The shipwright's yard and the drydock (Town): shipwrights make pitch, tar, ship timber, masts and fishing boats, and with a drydock they build the merchant cog and the warship. Tailors weave sailcloth, and the forge makes anchors.\n• The boathouse (Village): a sea storm can't tear your boats loose.\n• A lighthouse you can build (Village): with a keeper at work, your boats sail even on stormy days.\n• Pirates: from the Village stage on, pirates raid coastal towns from the sea. After the first year, or once you're a City, sea reavers come instead, and they're tougher. Both carry coin.\n• Defending the coast: - A harbor chain makes pirates and sea reavers much weaker, and each coastal ballista weakens them a little more. - The naval barracks holds marines. With a warship and 2 marines, pirates are met at sea and driven off before they land. - Marines also fight in raids and wear armor from your stores.\n• Enemy warships: at war with the realm beyond the pass, an enemy warship may bombard your shore. A coastal ballista or your warship drives it off.\n• The sea serpent: in summer it may rise and drag a fishing boat under, unless your warship is there to drive it off.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.85/emberhold-0.85-windows.zip",
+     "size": 42177009,
+     "sha256": "c0a98971f8930fc011cc6ac591d9aa387ee8dec979174759e1fbeed03e3fc60f"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.85/emberhold-0.85-macos.zip",
+     "size": 63497695,
+     "sha256": "3013843bdb1ce47c2ea39e22d87db25ccf7ca5b83ccd859958860d15767c041d"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.85/emberhold-0.85-linux.zip",
+     "size": 35094529,
+     "sha256": "4814b33884c0d4e4033e5570ed7fdc93ef545474405eb73a28d72b155eebb72a"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.84",
    "id": "0.84",
    "date": "Dec 29, 2026",
@@ -867,5 +891,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 22:32 UTC"
+ "updated": "2026-12-29 22:44 UTC"
 }
