@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.63",
+   "id": "0.63",
+   "date": "Dec 29, 2026",
+   "title": "Expedition gear and the dangers of the wild",
+   "notes": "• Better light: pitch torches burn 6 hours and tallow torches 5 (a plain torch burns 3). The horn lantern burns a candle or lamp oil from your pack for 10 hours and lights more of a cave. When your light dies, the best one you carry is lit next.\n• Sleep out in the wild: a bedroll lets you sleep anywhere like in a rough shelter (sleep by a fire, or the cold gets in), and a hide tent almost as well as in a hut, out of the night cold.\n• The travel pot: with 1 wood, roast your raw meat and fish wherever you are, and melt snow into water in winter.\n• The compass tells you how far home is and which way, and where the nearest cave you've found lies.\n• The spyglass: hold it outdoors by day and you see much farther as you walk.\n• Sledgehammers (bronze and iron): hold one in a cave and cave rock breaks in one blow. Your miners and quarrymen use them too.\n• The climbing pick climbs ledges like a grappling hook. The tinderbox lights a campfire with 1 wood. The sled carries 8 more stacks over snow. The leather satchel is a big belt bag with 3 more stacks.\n• Cave-ins: now and then when you dig in a cave, the roof comes down round you. Rubble blocks the way and you take a knock (half as bad with a helm). The bigger the cave, the more often.\n• Bad air: the far end of some large caves holds foul air that hurts you each hour you stay.\n• Quicksand in the marshes and on sandy shores drags at your legs and wears you out.\n• Sinkholes in the hills and meadows drop into a cave: bring a rope or a climbing pick to climb down.\n• Frozen waterfalls in the mountains and the tundra: in winter, chip ice from them.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.63/emberhold-0.63-windows.zip",
+     "size": 41657255,
+     "sha256": "4d6c9c6a4351c3971e3455a6190cbd5769de971dcd5b9a4baf7cac088135de7a"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.63/emberhold-0.63-macos.zip",
+     "size": 62973443,
+     "sha256": "19e314c6ca0ecf2af4255d3f0e3f08f3c0c72385d245cb6d88b6b55f18291b17"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.63/emberhold-0.63-linux.zip",
+     "size": 34576987,
+     "sha256": "ed36891888a985744728f8c5ced3a62260fe844316e87442d70c45c34927b416"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.62",
    "id": "0.62",
    "date": "Dec 25, 2026",
@@ -339,5 +363,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-25 02:31 UTC"
+ "updated": "2026-12-29 15:35 UTC"
 }
