@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.80",
+   "id": "0.80",
+   "date": "Dec 29, 2026",
+   "title": "The late defenses",
+   "notes": "• The curtain wall (City): a fourth wall tier after the battlement. It has 240 health, raiders' blows barely mark it, and your guards shoot from its wall walk. You can rebuild battlements into curtain walls where they stand.\n• New towers: - The stone tower (Village) shoots further and harder than a wooden tower. - The ballista tower (Town) fires a heavy bolt that goes through one raider into the next. - The catapult platform (City) hurls stones at the thickest knot of raiders. - The beacon tower (Hamlet) warns everyone in time, so every raid is a little weaker. - All of them strengthen your walls' defense like a tower.\n• Traps: a pit trap (Homestead) catches the first raider who steps on it and is set again each morning. A caltrops field (Village) hurts every raider who crosses it. Your own people walk over both safely.\n• The sea wall (Town): built by the shore, it means sea storms take nothing from you.\n• New names: the stronger gates are now called the reinforced gate and the portcullis gatehouse, and the second spike tier is iron spikes.\n• Creative: `/visitor` now also brings the hermit, the fortune teller, the royal messenger, the tax collector and the noble suitor.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.80/emberhold-0.80-windows.zip",
+     "size": 42061770,
+     "sha256": "34457ce8c8e15f8f225b44f64a90a8c4e7b833d5922fbb85fb0dcb5721e9d144"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.80/emberhold-0.80-macos.zip",
+     "size": 63382409,
+     "sha256": "83993228eda7233fd6fc767c370346fcf70077cf522594e2859b27a726532742"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.80/emberhold-0.80-linux.zip",
+     "size": 34981428,
+     "sha256": "e6a7f563ce79ad0223d53050639204d330ab9ff5b8530252f1d6b3387ace5a68"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.79",
    "id": "0.79",
    "date": "Dec 29, 2026",
@@ -747,5 +771,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 21:13 UTC"
+ "updated": "2026-12-29 21:24 UTC"
 }
