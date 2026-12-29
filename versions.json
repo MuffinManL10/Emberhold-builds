@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.70",
+   "id": "0.70",
+   "date": "Dec 29, 2026",
+   "title": "Town life",
+   "notes": "• The town hall (Town): clerks bring in a coin a day each in fees. Once a season, call a town meeting, and everyone is happier and trusts you more.\n• The courthouse (Town): with a judge, your people trust you a little more every day, and troublemakers who slipped in are found out sooner.\n• The gaol (Town): with a jailer, thieves caught in the night are locked up, and you get back what they took.\n• The guildhall (Town): with a guildmaster, every craft in town works 5% faster.\n• The schoolhouse (Village): with a teacher, children go to school every day. Those with enough lessons grow up to work 10% faster all their lives. A blackboard and school benches (from the carpenter) help them learn faster.\n• The orphanage (Town): children who have lost both parents are happier there.\n• The bathhouse (Village): bath attendants lift everyone's spirits a little each day, and scrub the fleas out of a home every day.\n• The warmhouse (Village): in the cold it burns half a wood an hour from your stores and keeps everyone near it warm.\n• The theater (City): actors put on a play every week, and the whole town comes out to see it.\n• The tavern keeper: a new job at the tavern. Every drink cheers a little more.\n• The merchant's coat: work clothes for traders, marketeers and bankers, from the tailor.\n• New visitors: a hermit who trades stories and herbs for a meal, a fortune teller, orphans looking for a home, beggars, sick travelers who need tending, and (with a ferry landing) a ferryman you can hire for the season.\n• The influx: once a year in spring, once your town is a Village, a whole crowd of newcomers may come at once.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.70/emberhold-0.70-windows.zip",
+     "size": 41905167,
+     "sha256": "faadc57945ed9c6ab835acc0b534e1322f6ee404381b666b10c6911b135546b7"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.70/emberhold-0.70-macos.zip",
+     "size": 63221708,
+     "sha256": "dbb393d1762c0d8e329f91ccd45894109d73af96d0bd019ee35de5292ad6ef5c"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.70/emberhold-0.70-linux.zip",
+     "size": 34824536,
+     "sha256": "ae097a6131f1b99833d4932909bc4468d0bb213ff9a77d18d5be8187246f7e53"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.69",
    "id": "0.69",
    "date": "Dec 29, 2026",
@@ -507,5 +531,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 18:11 UTC"
+ "updated": "2026-12-29 18:25 UTC"
 }
