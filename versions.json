@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.65",
+   "id": "0.65",
+   "date": "Dec 29, 2026",
+   "title": "Beasts of the Long Dark and trophies",
+   "notes": "• New beasts, who only come once your town is big enough to draw them: - From a hamlet: bog lights over the marshes at night. They lure you on and sap your strength. Strike them, or keep away. - From a village: ashwolves in the Ashlands, hollow stags in the woods at night (they leave you alone unless you hunt them), frost wraiths on winter nights in the tundra (they put out your torch), drowned ones on rocky shores at night, and haunts in the old ruins. - From a town: wargs, wyverns in the mountains, griffins, and barrow wights on the heath. - Cinder hounds hunt the lava tubes underground.\n• Hides and gear: ashwolf pelts make a warm ashwolf cloak at the tailor. Cave trolls now leave troll hide, and the tannery makes troll-hide armor from it.\n• 24 trophies to hang in your home. Each is its own kind, so a whole wall of them adds to comfort: - The carpenter mounts deer antlers, a boar's head and every legendary fish you land. - Others you win: bear claws, an elk's antlers, a ram's horn, a seal tusk, a griffin feather fan, an alpha wolf's pelt, a raider chief's banner and axe, a highwayman's mask, a giant pike's skull, your ruler's first wolf tooth, and a siege stone from the first raid you drive off. - The fair has two new contests: the harvest contest (bring a pumpkin) and the sheep show (you need sheep in your fold). Win for a prize ribbon.\n• Ghosts of the drowned, ruin haunts and barrow wights sometimes leave old relics behind.\n• Fish a lake at night once your town is a village, and something very big may take your line...",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.65/emberhold-0.65-windows.zip",
+     "size": 41732138,
+     "sha256": "cbbb49f190545ab2e393293c56ef47561d68a2cc7f73166a85cc2ca489ce171f"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.65/emberhold-0.65-macos.zip",
+     "size": 63048904,
+     "sha256": "21f30697598b2be375ac4de3ee51d8c4cc7cb59472d56fad39ef01b50374c9a0"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.65/emberhold-0.65-linux.zip",
+     "size": 34649463,
+     "sha256": "06bbb22f455148ce98c8973e6977e6370a5352d3be312b1ae9581b9efaac714f"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.64",
    "id": "0.64",
    "date": "Dec 29, 2026",
@@ -387,5 +411,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 16:00 UTC"
+ "updated": "2026-12-29 16:44 UTC"
 }
