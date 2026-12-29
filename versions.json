@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.64",
+   "id": "0.64",
+   "date": "Dec 29, 2026",
+   "title": "The underground",
+   "notes": "• Seven kinds of cave, decided by the land over the cave mouth: shallow caves, deep caverns, old Empire mines, ice caves (in the tundra and mountains), glowcap grottos (in the woods), flooded caves (by marsh, lake and shore) and lava tubes (in the hot springs and the Ashlands).\n• 17 things to find down there: - Stalagmites and collapsed tunnels block the way until you break through with a pickaxe. - Underground lakes let you drink and fish for blind cave fish. Underground rivers rush past too fast to cross. - Glowcap beds give glowcaps, and their light keeps the cave cold off. - Bat roosts hold guano to dig up with a shovel. Spider lairs hold spider silk (burn through the webs with a torch), but spiders guard them. - Old cave paintings tell of the people who lived here before the Empire. - Search bone piles, old Empire mine shafts and mine carts (ore and coal), hidden caches (food, torches, a knife), sunken chests (coin) and frozen soldiers in the ice. - Ice walls give ice. Lava vents keep you warm, and give ember shards if you don't mind burnt hands. - Echoing chasms in big caves: climb down with a rope or a climbing pick for gold and ore.\n• Cave creatures: cave crawlers hunt the deep caverns by sound, so stand still and they lose you. Ice crawlers wait under the ice until you come close. Blind cave salamanders slip away from your footsteps; their skin is used for fire ward potions.\n• Spider silk: cave spiders and spider lairs give it, and your weaver spins it into silk.\n• On the surface: obsidian flows in the hot springs and the Ashlands (mine them with an iron pickaxe), starmetal craters where stars once fell (a steel pickaxe), and fairy rings in the meadows and woods. Folk say never to step inside a fairy ring...",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.64/emberhold-0.64-windows.zip",
+     "size": 41680124,
+     "sha256": "44bec76577bcca9cfcd50a9f78cb7b93071ece25a1e9ea04e34c5af2c0cbf209"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.64/emberhold-0.64-macos.zip",
+     "size": 62998572,
+     "sha256": "6ab7f02ea9f1fe4e36d5305963f3d33c82bac2fca8c79a045a9bc4491de01b87"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.64/emberhold-0.64-linux.zip",
+     "size": 34599930,
+     "sha256": "f115e423136d5cb55460644addc26465de119b99c3d6df446ca1917e625e88df"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.63",
    "id": "0.63",
    "date": "Dec 29, 2026",
@@ -363,5 +387,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 15:35 UTC"
+ "updated": "2026-12-29 16:00 UTC"
 }
