@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.83",
+   "id": "0.83",
+   "date": "Dec 29, 2026",
+   "title": "The army",
+   "notes": "• Soldiers: build a training yard (Village) for up to 4 soldiers. A barracks works too. - Soldiers drill every day. When a raid comes, they run to the fight with your guards. - Drilled soldiers hit harder, and harder still with practice swords in your stores. - Soldiers take weapons and armor from your stores just like guards.\n• Archers: build an archery range (Village) for up to 4 archers. In a raid they shoot any raider they can see within 6 tiles, from wherever they stand. Better arrows in your stores hit harder.\n• The mustering field (Town): when a raid comes, up to 6 of your grown-up workers answer the muster and fight beside your soldiers.\n• The war camp (Town): with 3 or more soldiers and archers, every few days they march out against the nearest bandit camp you've found. They clear it and bring its stash home. A small band may come back with someone wounded.\n• Raids while you're away are weaker the more soldiers, archers and levy you have.\n• War horses: with a training yard, you can train a riding horse at your stable into a war horse, using a bridle. - A war horse runs a little faster. - Carry barding in your pack while you ride: leather takes 5% off blows, mail 10% and plate 15%. Plate barding slows the horse a little.\n• More for your horse: - A pack saddle lets your horse carry 4 more stacks. - A sledge harness lets your horse pull your sled on snow, for 6 more stacks.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.83/emberhold-0.83-windows.zip",
+     "size": 42146212,
+     "sha256": "f5a37b87f8f3df04550df8b815dd5c378446abbf361918562b53d8e54cbc24ba"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.83/emberhold-0.83-macos.zip",
+     "size": 63465185,
+     "sha256": "306906927beea0c9eb0a0fbc1389739c7596783bd4a6952600e8044e3e591ed8"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.83/emberhold-0.83-linux.zip",
+     "size": 35063406,
+     "sha256": "c305123abb936e4b3d49e73625f6a4bf04ca6fd2cdf462ed63940f6dd3fd3892"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.82",
    "id": "0.82",
    "date": "Dec 29, 2026",
@@ -819,5 +843,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 22:08 UTC"
+ "updated": "2026-12-29 22:18 UTC"
 }
