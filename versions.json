@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.82",
+   "id": "0.82",
+   "date": "Dec 29, 2026",
+   "title": "Armor",
+   "notes": "• Eight armor sets, from head to foot: padded, hardened leather, studded leather, bronze scale, chain, iron plate, steel plate and the royal guard's. Each set has a helm, armor, leggings, gauntlets and boots. - Wear all five pieces of one set to get 5% more armor. - Plate is heavy, so you walk a little slower in it.\n• Six helms: the nasal helm, the kettle hat (it keeps the rain off), the great helm, the sallet, the bascinet and the arming cap. Carry an arming cap in your pack while you wear a metal helm, and it pads the helm.\n• Ten shields, from the wooden buckler to the steel heater: - A stronger shield lets less of a blow through. - A buckler makes parrying a little easier. - A tower shield or a pavise stops arrows dead. - A kite shield covers your legs too.\n• Belt gear: the large quiver, belt pouch, bandolier, scabbard and sword belt. A scabbard or sword belt makes your blows come a little faster.\n• Bracers, a gorget and gilded ceremonial armor for the court.\n• The armorer's workshop (Village): an armorer makes mail, plate, helms and shields for your stores.\n• Guards and knights now dress for battle: each morning they put on the best armor in your stores. Raids that strike while you're away are weaker against armored guards. Your other people leave the armor alone.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.82/emberhold-0.82-windows.zip",
+     "size": 42130197,
+     "sha256": "740d0edf55335e995d65c4b3896c4eb300119db5dd77211cb325ed79e9731ab2"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.82/emberhold-0.82-macos.zip",
+     "size": 63450921,
+     "sha256": "ce4ac8ab4162ed194babd253d9b7fe9e370d80116c1e4657e5438202621d2825"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.82/emberhold-0.82-linux.zip",
+     "size": 35050085,
+     "sha256": "668d2870884a7df5c5b6563eb7d6bae354592b5364d485652020789bbea377a0"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.81",
    "id": "0.81",
    "date": "Dec 29, 2026",
@@ -795,5 +819,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 21:48 UTC"
+ "updated": "2026-12-29 22:08 UTC"
 }
