@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.66",
+   "id": "0.66",
+   "date": "Dec 29, 2026",
+   "title": "Ruins and abandoned places",
+   "notes": "• 18 new places to find, each with its own story the first time you look around, and things to search for: - Empire milestones name lost cities, and point the way to old Empire ruins you haven't found yet. - A sunken city lies under a clear lake. Dive down when the ice is gone. - Burned villages, abandoned farmsteads (wild seeds and a well), old battlefields (rusted weapons, more every fortnight) and siege camp remains. - Barrow mounds on the heath and crypts under ruined chapels hold gold and relics. Open them at night and something may rise... - Standing stones leave you rested and whole once a season. A prayer at a ruined wayside shrine eases your hurts. - Old wells give water, coins from old wishes, and luck for the day if you drop in a coin of your own. - Sky-scars in the Ashlands still burn, and give ember shards. - Plague villages are full of good things, but you may bring a fever home unless you carry a plague mask. - A drowned chapel in the marsh, its bell still hanging; frozen caravans in the tundra (bring a shovel); a burned alchemist's workshop in the old woods; gallows hill, where an outlaw hid a map to a bandit camp; and a lighthouse keeper's cottage on the rocks.\n• Every place you find goes in your chronicle.\n• The great Empire ruins (forts, villas, temples, the mine town, the bathhouse, the granary, the library, the observatory, the colossus, the mage's tower, the aqueduct and the roads) are still out there to find, clear, salvage and restore.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.66/emberhold-0.66-windows.zip",
+     "size": 41750801,
+     "sha256": "7fa9219ad3f1c5cbab8031a8d1cdbd2dcdfb8cb6d15546ee8a5335250cc81172"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.66/emberhold-0.66-macos.zip",
+     "size": 63065175,
+     "sha256": "d546f38c9d6c0c82bfdc41407858e69270659fc18a29bf97ae0bf195cc84318a"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.66/emberhold-0.66-linux.zip",
+     "size": 34669435,
+     "sha256": "507f0fec7b169711c11fba9ea0be2134476908303cc86fff3b853fbf48e3a26c"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.65",
    "id": "0.65",
    "date": "Dec 29, 2026",
@@ -411,5 +435,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 16:44 UTC"
+ "updated": "2026-12-29 17:10 UTC"
 }
