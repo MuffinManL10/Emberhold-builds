@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.72",
+   "id": "0.72",
+   "date": "Dec 29, 2026",
+   "title": "Squares, gardens and landmarks",
+   "notes": "• Town beauty: every kind of garden piece, square and landmark makes the town prettier, and a pretty town is a happier one each day. Check a piece to see your town's beauty.\n• Gathering places: - A bonfire ring to gather round in the evenings. - A notice board that shows who is hungry, cold, sick, idle or without a bed. - Benches and picnic tables. - The town square: every seventh day is market day, and a trader comes to town. - A maypole for a big dance on the first day of spring. - A bandstand with music once a week (better with an instrument in your stores). - A gazebo.\n• Gardens: flower beds, planter boxes, hedges, topiary and an ornamental pond (all make nearby homes more comfortable). There's also the pleasure garden (Town): everyone is happier, and you can walk there once a day to rest.\n• Landmarks: - A fountain (it plays all day with an aqueduct) and a sundial. - The founder's statue and the ruler's statue, which build trust. - The clock tower (City): every job 3% faster. - The bell tower: services cheer more. - The triumphal arch: beating a raid cheers everyone. - The Hall of Heroes: remember your dead. - An obelisk.\n• Banners and signs: a flagpole, a mural wall, and market stalls that sell your extra food for coin each morning.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.72/emberhold-0.72-windows.zip",
+     "size": 41935224,
+     "sha256": "301ff01366019b941651379c236407f268484cae588c379a0ec09d1eeabd1574"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.72/emberhold-0.72-macos.zip",
+     "size": 63252009,
+     "sha256": "4d459c1be5ffdb5941f5cfba87dc3866460484dde8e2e85966e795e99c26c277"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.72/emberhold-0.72-linux.zip",
+     "size": 34851942,
+     "sha256": "deebba048fa5d36f53d44abe83b1024209f15336b37442e58fc6e966a1c0bb05"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.71",
    "id": "0.71",
    "date": "Dec 29, 2026",
@@ -555,5 +579,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 18:39 UTC"
+ "updated": "2026-12-29 18:52 UTC"
 }
