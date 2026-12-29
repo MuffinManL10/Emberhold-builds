@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.69",
+   "id": "0.69",
+   "date": "Dec 29, 2026",
+   "title": "Faith and the chapel",
+   "notes": "• The chapel (Village), church (Town) and cathedral (City), with a new job: the priest. - Every seventh day the priests hold a service, and everyone is happier for it. A church does better than a chapel, and a cathedral best of all. A cathedral also draws pilgrims, so visitors come sooner. - Weddings are now held in the house of worship, and a priest marries the couple.\n• Furnish it: pews (up to 4) and an altar make the services better. A church bell rings every morning. At a baptismal font your priest blesses each newborn, and the family is proud. In a confessional, the unhappiest soul in town can unburden themselves each day.\n• New clothes: priest's vestments (better services), monk's and nun's habits (work clothes for monks and priests) and the pilgrim's cloak, all from the tailor.\n• Wayside shrine: stop for a prayer once a day to ease your hurts. Memorial stone: your dead are remembered by name, and funerals ease the grief more. Monument to the Long Dark (Town): the Longest Night means more beside it.\n• Three new places in the wild: - A survivor monastery. The monks heal you once a week, sell books, and can teach your priests the old rites. - A lepers' colony. Bring them food or medicine, and your people are proud of their ruler. - A pilgrim shrine with its keeper. Pray there once a season for a strong blessing, stronger still in a pilgrim's cloak.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.69/emberhold-0.69-windows.zip",
+     "size": 41886018,
+     "sha256": "1450d8d5d2a735be5141161d99f75d4b1c6b5ae5b334a91928bb2652572be59f"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.69/emberhold-0.69-macos.zip",
+     "size": 63200366,
+     "sha256": "a33cb5ca10c6dc6496bfb8cf6a6812b296f66bd06171a7ee5c3dd78f95531960"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.69/emberhold-0.69-linux.zip",
+     "size": 34803949,
+     "sha256": "717752e14a3bc72c33b853d7b82faa9ae00cd1d980f345cccaa235104e6d1079"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.68",
    "id": "0.68",
    "date": "Dec 29, 2026",
@@ -483,5 +507,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 17:43 UTC"
+ "updated": "2026-12-29 18:11 UTC"
 }
