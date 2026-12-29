@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.76",
+   "id": "0.76",
+   "date": "Dec 29, 2026",
+   "title": "Silver, gems and the jeweler",
+   "notes": "• Silver veins shine among the mountain rocks and deep in the bigger caves. You need an iron pickaxe or better. Melt silver ore with a little lead at the forge, or a smelter does it at the bloomery.\n• Twelve gems: amethyst, garnet, jasper, agate, amber, jet, pearl, sapphire, ruby, emerald, opal and rock crystal. - Caves now hold gem pockets, crystal clusters and sunstone geodes. Dig them out with a pickaxe. - The quarry turns up jasper and agate. Jet washes up with the amber on the shore. Oyster reefs and mussel beds sometimes give a pearl.\n• The deep mine (Town): deep miners dig silver ore, lead ore, gold and now and then a gem. Build it among rocks, like a mine.\n• The jeweler's workshop (Town) and its jeweler, who makes 20 pieces of jewelry. There are rings, necklaces, chains, brooches, prayer beads, a holy pendant and silver earrings. For your court there are the gold chain of office, the crown, the royal crown, the consort's diadem and the heir's coronet. Jewelry is fine to wear, and the grand pieces make your court's dues, feasts and alms sit better with people.\n• Silver for the home: silver candlesticks, vases, plates and goblets.\n• Silver marks: the mint strikes them from silver. Each one counts as 10 coin in your stores and is changed into coin when you pay.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.76/emberhold-0.76-windows.zip",
+     "size": 41999849,
+     "sha256": "078349b630081c883766ecd197514d4ce2e4c48bbcfb7fe00ba6c41784cc1a7f"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.76/emberhold-0.76-macos.zip",
+     "size": 63317714,
+     "sha256": "2ac59b32f7535a0b0df2853e8d762dfbd4e9bd5f18257cb84477d1da8f6197e0"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.76/emberhold-0.76-linux.zip",
+     "size": 34919733,
+     "sha256": "fd465201371184146608992e5fd761f57da8f59fe5db81e6327791a0577c0082"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.75",
    "id": "0.75",
    "date": "Dec 29, 2026",
@@ -651,5 +675,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 20:11 UTC"
+ "updated": "2026-12-29 20:32 UTC"
 }
