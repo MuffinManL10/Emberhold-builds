@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.78",
+   "id": "0.78",
+   "date": "Dec 29, 2026",
+   "title": "The ruler's seat and household",
+   "notes": "• New seats for the ruling family: a manor house (Town), a keep and a castle (City), and the royal palace (Kingdom). The grander your seat, the happier everyone is each day and the better your court sits with people. Each one's storeroom is one of the lord's stores, and a keep or a castle means raiders do less harm while you are away.\n• The household: councillors meet at your seat (each one cheers the town a little, up to 2), a royal guard captain at a keep, castle or palace makes every guard fight better, and while you are married and live in a manor house or better, your consort cheers everyone too. Old people now count: each citizen of 60 or more gives the town a little wisdom and cheer.\n• The treasury: thieves can't touch your coin while it stands. Its steward keeps the stores: fuel lasts 10% longer, and in winter your people worry less.\n• The royal kitchens: a royal cook makes royal banquet platters and royal vintage. Kept in your stores, they're served at your next feast for extra cheer, and at festivals, weddings and coronations. A royal food taster makes food poisoning half as common.\n• The noble townhouse: a tall, fine home for 4. Nobles expect luxury: at comfort 25 they are much happier, below it they grumble.\n• New goals once you reach a Town, a City and a Kingdom: glaze a home, build a manor house, seat a councillor, build a keep, a treasury and the royal kitchens, wear a crown, and finally build the royal palace and hold a royal banquet.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.78/emberhold-0.78-windows.zip",
+     "size": 42023292,
+     "sha256": "4f18a7ae6709f570d65e5895f59b081e9b0bb2ecb3a9e2a4cae0e29e0b6d741f"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.78/emberhold-0.78-macos.zip",
+     "size": 63340229,
+     "sha256": "055c3f3173bc9876f7ea6e88240b69941861af69e42f0ff29913901cfcdc1fd3"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.78/emberhold-0.78-linux.zip",
+     "size": 34941110,
+     "sha256": "688a3e585b73d2cb24045a7ea5ce2271ccaa3a7b4d50fafc4a55896452796bf4"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.77",
    "id": "0.77",
    "date": "Dec 29, 2026",
@@ -699,5 +723,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 20:42 UTC"
+ "updated": "2026-12-29 20:56 UTC"
 }
