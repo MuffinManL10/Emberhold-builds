@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.77",
+   "id": "0.77",
+   "date": "Dec 29, 2026",
+   "title": "Noble and ceremonial clothes",
+   "notes": "• Velvet and brocade: the weaver turns imported silk into velvet (Town), and silk with gold into brocade (City).\n• 16 noble and ceremonial pieces from the tailor: a silk doublet, velvet gown, brocade coat, fur-trimmed robe, feathered cap, noble's hose, embroidered tunic, fine cloak, wedding gown and doublet, mourning clothes, coronation robes, the royal mantle, a festival costume, jester's motley and envoy's robes. They are warm and fine to wear. The grand ones make your court's dues, feasts and alms sit better with people.\n• Clothes for the big days: wedding clothes, mourning clothes, coronation robes, the herald's tabard, festival costumes and jester's motley make their ceremony merrier when they're in your stores, like the festival decor. They aren't used up.\n• Clothing of office: the heir's tunic, the sash of office, the herald's tabard and the tabard of the realm.\n• New work clothes: the scholar's robe (scholars, librarians, professors and clerks), messenger's boots (haulers) and the executioner's hood (the jailer and the judge). Each makes them 10% faster.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.77/emberhold-0.77-windows.zip",
+     "size": 42011285,
+     "sha256": "4ee3c8b54e5b27af132001a421f579e0a478cc5905f49804b5e44c48c9f96274"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.77/emberhold-0.77-macos.zip",
+     "size": 63330935,
+     "sha256": "8966b858529ad6cd1e8e38f800d439f59eb0a8ef475d4c31534341e8aa1105a6"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.77/emberhold-0.77-linux.zip",
+     "size": 34930408,
+     "sha256": "22ba1d1c16151c39a2fbe59e8d304221729b9134e2dd922bb3a6f298e1cbd8e5"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.76",
    "id": "0.76",
    "date": "Dec 29, 2026",
@@ -675,5 +699,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 20:32 UTC"
+ "updated": "2026-12-29 20:42 UTC"
 }
