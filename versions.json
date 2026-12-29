@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "ver": "Alpha 0.79",
+   "id": "0.79",
+   "date": "Dec 29, 2026",
+   "title": "Knights, envoys and the tourney",
+   "notes": "• Knights: the knights' hall (City) takes up to 4 knights sworn to your house. Each one makes raids weaker, and more so with a masterwork weapon for them in your stores.\n• Masterwork tools and weapons: at the steelworks you can forge the finest of all: an axe, a pickaxe and a knife your workers use (the best tier there is), and a spear, longsword, battle axe, warhammer, halberd and dagger for your knights.\n• The mews and the falconer (Town): they raise falcons, barn owls, ravens, swans and peacocks. - A falcon in your stores sends the falconer hawking and keeps the crows off your fields. - Owls hunt mice like cats. - A raven carries news home like a pigeon, then flies back to you. - Swans and peacocks cheer everyone when your family keeps a great house.\n• The tourney grounds (City): every summer your town holds a tourney. Everyone is happier, and your people can win the tourney trophy, the archery prize arrow, the golden spur and the hound's collar for their homes.\n• The embassy and the envoy (Kingdom): your vassals send a tribute chest each season, and your steward opens it for coin and gold. With the envoy you can also write a royal charter, which doubles your guild's bonus.\n• New visitors: - The royal messenger brings news from the roads, and for 2 coin carries word to your outposts. - The tax collector comes once a year to a Town or City. Pay, or your people will worry. - A noble suitor courts your grown child and brings gifts.\n• Plots: a very unhappy grown child of yours may plot against you. A councillor will catch it.",
+   "files": {
+    "windows": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.79/emberhold-0.79-windows.zip",
+     "size": 42041382,
+     "sha256": "ef6b829ae3a034b200dd99c4e8a6324c2f197a9d6e439982e5d0fe9d394e0386"
+    },
+    "macos": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.79/emberhold-0.79-macos.zip",
+     "size": 63360653,
+     "sha256": "ddc6c2aaf704e5309071c961f0e941fecbfc4098d83366ca3a45b9c73cce819a"
+    },
+    "linux": {
+     "url": "https://github.com/MuffinManL10/Emberhold-builds/releases/download/alpha-0.79/emberhold-0.79-linux.zip",
+     "size": 34962061,
+     "sha256": "4d4ab28a22a2c52af34fa7737a81eef9e0ec18e56cf90491d20aeb0902579142"
+    }
+   }
+  },
+  {
    "ver": "Alpha 0.78",
    "id": "0.78",
    "date": "Dec 29, 2026",
@@ -723,5 +747,5 @@
  ],
  "launcher": "1.0",
  "page": "https://muffinmanl10.github.io/Emberhold-builds/",
- "updated": "2026-12-29 20:56 UTC"
+ "updated": "2026-12-29 21:13 UTC"
 }
